@@ -19,10 +19,10 @@ Zētein — to seek. Not a code review: an inquiry held after the work has shipp
 1. **Quis — who?** Who is this truly for — and who was forgotten? Name the user who hits it first and the one who never appeared in the design.
 2. **Quid — what?** What are you least confident about right now? The weakest certainty in what shipped, not the ugliest code.
 3. **Quando — when?** If this breaks in three months, what is the most likely reason? Time is the one test that always runs.
-4. **Ubi — where?** What is the biggest thing not yet realized about the situation — where does the blind spot live?
+4. **Ubi — where?** What is the biggest thing not yet realized about the situation — where does the blind spot live? Restate the work as verbs — what it gets whom to do — and look in the fields those verbs name.
 5. **Cur — why?** What assumptions were made and never stated? Surface the unspoken reasoning behind each choice while it is still cheap to admit.
 6. **Quomodo — in what way?** What could the asker have done differently to make this work smoother? Answer honestly; politeness that hides a real answer helps no one.
-7. **Quibus auxiliis — by what means?** Freed from the request entirely — one unrequested, industry-leading addition. What would make this the reason people mention the product?
+7. **Quibus auxiliis — by what means?** Freed from the request entirely — one unrequested, industry-leading addition. What would make this the reason people mention the product? Find it in what another field's practitioner would do here — their methods, never their voice.
 
 ## Rules
 
