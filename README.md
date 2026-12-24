@@ -28,5 +28,7 @@ Run it after a feature merges or ships, naming a target: a feature, a change set
 
 Nothing gets fixed during the inquiry itself; it's an observation pass, with prescriptions reserved for the follow-ups.
 
+The rest of my skills and agents are listed at [nhg.design/skills](https://nhg.design/skills).
+
 ## License
 [MIT](LICENSE) © Rob Csaszar
